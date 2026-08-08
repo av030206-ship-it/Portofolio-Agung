@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agung Valentino | Portofolio</title>
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom Configuration untuk Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: '#0f172a', // Slate 900
+                        gold: '#d97706', // Amber 600
+                        light: '#f8fafc', // Slate 50
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Animasi sederhana */
+        .fade-in { animation: fadeIn 1s ease-in-out; }
+        @keyframes fadeIn {
+            0% { opacity: 0; transform: translateY(20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-light text-slate-700 font-sans antialiased selection:bg-gold selection:text-white">
+
+    <!-- Navigation Bar -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="#home" class="text-2xl font-bold text-navy tracking-tighter">
+                        Agung<span class="text-gold">.</span>
+                    </a>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-slate-600 hover:text-gold transition font-medium">Beranda</a>
+                    <a href="#about" class="text-slate-600 hover:text-gold transition font-medium">Tentang</a>
+                    <a href="#skills" class="text-slate-600 hover:text-gold transition font-medium">Keahlian</a>
+                    <a href="#experience" class="text-slate-600 hover:text-gold transition font-medium">Pengalaman</a>
+                    <a href="#contact" class="text-slate-600 hover:text-gold transition font-medium">Kontak</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-navy focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="block px-3 py-2 text-slate-600 hover:text-gold hover:bg-slate-50 font-medium">Beranda</a>
+                <a href="#about" class="block px-3 py-2 text-slate-600 hover:text-gold hover:bg-slate-50 font-medium">Tentang</a>
+                <a href="#skills" class="block px-3 py-2 text-slate-600 hover:text-gold hover:bg-slate-50 font-medium">Keahlian</a>
+                <a href="#experience" class="block px-3 py-2 text-slate-600 hover:text-gold hover:bg-slate-50 font-medium">Pengalaman</a>
+                <a href="#contact" class="block px-3 py-2 text-slate-600 hover:text-gold hover:bg-slate-50 font-medium">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="pt-32 pb-20 md:pt-48 md:pb-32 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto flex flex-col-reverse md:flex-row items-center gap-12 fade-in">
+        <!-- Text Content -->
+        <div class="flex-1 text-center md:text-left">
+            <span class="inline-block py-1 px-3 rounded-full bg-amber-100 text-gold font-semibold text-sm mb-4">
+                Mahasiswa Keperawatan
+            </span>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-navy leading-tight mb-4">
+                Halo, Saya <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-navy to-gold">Agung Valentino</span>
+            </h1>
+            <p class="text-lg text-slate-600 mb-8 max-w-2xl mx-auto md:mx-0">
+                "Mengedepankan Komunikasi Efektif, Berpikir Kritis, dan Kepemimpinan untuk Memberikan Dampak Positif di Bidang Kesehatan serta Layanan Akademik."
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                <a href="#contact" class="px-8 py-3 bg-navy text-white font-medium rounded-full hover:bg-slate-800 transition shadow-lg shadow-navy/30">
+                    Hubungi Saya
+                </a>
+                <a href="#about" class="px-8 py-3 bg-white text-navy font-medium rounded-full border-2 border-navy hover:bg-slate-50 transition">
+                    Lihat Profil
+                </a>
+            </div>
+        </div>
+        
+        <!-- Image/Avatar -->
+        <div class="flex-1 flex justify-center md:justify-end">
+            <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-full border-8 border-white shadow-2xl overflow-hidden bg-slate-200">
+                <!-- Fallback Icon if Image is missing -->
+                <div class="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-slate-200 to-slate-300">
+                    <i class="fas fa-user-nurse text-6xl text-slate-400"></i>
+                </div>
+                <!-- Ganti URL ini dengan foto asli jika ada -->
+                <img src="https://ui-avatars.com/api/?name=Agung+Valentino&background=0f172a&color=d97706&size=512" alt="Agung Valentino" class="relative z-10 w-full h-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-navy mb-2">Tentang Saya</h2>
+                <div class="w-20 h-1 bg-gold mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <h3 class="text-2xl font-semibold text-navy">Berkomitmen & Berorientasi pada Hasil</h3>
+                    <p class="text-slate-600 leading-relaxed text-justify">
+                        Saya adalah mahasiswa D3 Keperawatan yang memiliki kemampuan komunikasi yang baik serta mampu menyampaikan gagasan secara jelas dan persuasif. Saya terbiasa berdiskusi secara kritis, bekerja sama dalam tim, dan mengelola program kerja secara terstruktur.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed text-justify">
+                        Dengan pengalaman organisasi sejak di bangku SMP hingga menjabat sebagai Gubernur Himpunan Mahasiswa di perguruan tinggi, saya memiliki komitmen tinggi, rasa tanggung jawab yang besar, serta orientasi pada hasil yang maksimal dalam setiap hal yang saya kerjakan.
+                    </p>
+                </div>
+                
+                <div class="bg-light p-8 rounded-2xl shadow-sm border border-slate-100">
+                    <h4 class="text-xl font-bold text-navy mb-6 border-b pb-2">Data Diri</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-calendar text-gold mt-1 w-6"></i>
+                            <div>
+                                <span class="block text-sm text-slate-400 font-medium">Tempat / Tanggal Lahir</span>
+                                <span class="block text-navy font-medium">Pekanbaru, 03 Februari 2006</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-venus-mars text-gold mt-1 w-6"></i>
+                            <div>
+                                <span class="block text-sm text-slate-400 font-medium">Jenis Kelamin</span>
+                                <span class="block text-navy font-medium">Laki-Laki</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-flag text-gold mt-1 w-6"></i>
+                            <div>
+                                <span class="block text-sm text-slate-400 font-medium">Kewarganegaraan</span>
+                                <span class="block text-navy font-medium">Indonesia</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-ring text-gold mt-1 w-6"></i>
+                            <div>
+                                <span class="block text-sm text-slate-400 font-medium">Status</span>
+                                <span class="block text-navy font-medium">Belum Menikah</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION (BADGES) -->
+    <section id="skills" class="py-20 bg-navy text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-2">Keahlian & Kemampuan</h2>
+                <div class="w-20 h-1 bg-gold mx-auto rounded-full mb-6"></div>
+                <p class="text-slate-300 max-w-2xl mx-auto">Kombinasi antara kemampuan teknis dan soft skills yang saya kembangkan untuk mendukung profesionalitas kerja.</p>
+            </div>
+            
+            <div class="flex flex-wrap justify-center gap-4">
+                <span class="bg-white/10 border border-white/20 text-gold px-6 py-3 rounded-full font-semibold flex items-center gap-2 hover:bg-gold hover:text-white transition cursor-default">
+                    <i class="fas fa-language"></i> Bahasa Inggris
+                </span>
+                <span class="bg-white/10 border border-white/20 text-gold px-6 py-3 rounded-full font-semibold flex items-center gap-2 hover:bg-gold hover:text-white transition cursor-default">
+                    <i class="fas fa-comment-dots"></i> Bahasa Indonesia
+                </span>
+                <span class="bg-white/10 border border-white/20 text-gold px-6 py-3 rounded-full font-semibold flex items-center gap-2 hover:bg-gold hover:text-white transition cursor-default">
+                    <i class="fas fa-file-word"></i> Pengetikan & Ms. Word
+                </span>
+                <span class="bg-white/10 border border-white/20 text-gold px-6 py-3 rounded-full font-semibold flex items-center gap-2 hover:bg-gold hover:text-white transition cursor-default">
+                    <i class="fas fa-microphone"></i> Public Speaking
+                </span>
+                <span class="bg-white/10 border border-white/20 text-gold px-6 py-3 rounded-full font-semibold flex items-center gap-2 hover:bg-gold hover:text-white transition cursor-default">
+                    <i class="fas fa-users"></i> Kerja Sama Tim
+                </span>
+                <span class="bg-white/10 border border-white/20 text-gold px-6 py-3 rounded-full font-semibold flex items-center gap-2 hover:bg-gold hover:text-white transition cursor-default">
+                    <i class="fas fa-chess-king"></i> Kepemimpinan
+                </span>
+                <span class="bg-white/10 border border-white/20 text-gold px-6 py-3 rounded-full font-semibold flex items-center gap-2 hover:bg-gold hover:text-white transition cursor-default">
+                    <i class="fas fa-chalkboard-teacher"></i> Mengajar
+                </span>
+                <span class="bg-white/10 border border-white/20 text-gold px-6 py-3 rounded-full font-semibold flex items-center gap-2 hover:bg-gold hover:text-white transition cursor-default">
+                    <i class="fas fa-comments"></i> Komunikasi Efektif
+                </span>
+                <span class="bg-white/10 border border-white/20 text-gold px-6 py-3 rounded-full font-semibold flex items-center gap-2 hover:bg-gold hover:text-white transition cursor-default">
+                    <i class="fas fa-brain"></i> Berpikir Logis & Sistematis
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE, EDUCATION & ACHIEVEMENTS SECTION -->
+    <section id="experience" class="py-20 bg-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-navy mb-2">Perjalanan & Pengalaman</h2>
+                <div class="w-20 h-1 bg-gold mx-auto rounded-full"></div>
+            </div>
+
+            <!-- Bagian Pendidikan & Organisasi (2 Kolom) -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-12">
+                
+                <!-- Pendidikan -->
+                <div>
+                    <h3 class="text-2xl font-bold text-navy mb-8 flex items-center gap-3">
+                        <i class="fas fa-graduation-cap text-gold"></i> Riwayat Pendidikan
+                    </h3>
+                    <div class="space-y-6">
+                        <!-- Edu 1 -->
+                        <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-gold relative hover:-translate-y-1 transition duration-300">
+                            <span class="absolute top-6 right-6 text-sm font-bold text-slate-400 bg-slate-100 px-3 py-1 rounded-full">2024 - Sekarang</span>
+                            <h4 class="text-lg font-bold text-navy mb-1">D3 Keperawatan</h4>
+                            <p class="text-slate-600 font-medium">Poltekkes Kemenkes Riau</p>
+                        </div>
+                        <!-- Edu 2 -->
+                        <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-navy relative hover:-translate-y-1 transition duration-300">
+                            <span class="absolute top-6 right-6 text-sm font-bold text-slate-400 bg-slate-100 px-3 py-1 rounded-full">2021 - 2024</span>
+                            <h4 class="text-lg font-bold text-navy mb-1">Sekolah Menengah Atas</h4>
+                            <p class="text-slate-600 font-medium">SMAN 12 Pekanbaru</p>
+                        </div>
+                        <!-- Edu 3 -->
+                        <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-navy relative hover:-translate-y-1 transition duration-300">
+                            <span class="absolute top-6 right-6 text-sm font-bold text-slate-400 bg-slate-100 px-3 py-1 rounded-full">2018 - 2021</span>
+                            <h4 class="text-lg font-bold text-navy mb-1">Sekolah Menengah Pertama</h4>
+                            <p class="text-slate-600 font-medium">SMPN 20 Pekanbaru</p>
+                        </div>
+                        <!-- Edu 4 -->
+                        <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-navy relative hover:-translate-y-1 transition duration-300">
+                            <span class="absolute top-6 right-6 text-sm font-bold text-slate-400 bg-slate-100 px-3 py-1 rounded-full">2012 - 2018</span>
+                            <h4 class="text-lg font-bold text-navy mb-1">Sekolah Dasar</h4>
+                            <p class="text-slate-600 font-medium">SDN 130 Pekanbaru</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pengalaman Organisasi -->
+                <div>
+                    <h3 class="text-2xl font-bold text-navy mb-8 flex items-center gap-3">
+                        <i class="fas fa-sitemap text-gold"></i> Pengalaman Organisasi
+                    </h3>
+                    <div class="grid gap-4">
+                        <div class="flex items-center gap-4 bg-white p-4 rounded-xl shadow-sm border border-slate-100 hover:border-gold transition">
+                            <div class="w-12 h-12 flex-shrink-0 bg-blue-50 text-navy rounded-lg flex items-center justify-center text-xl">
+                                <i class="fas fa-users-cog"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-navy text-sm md:text-base">Gubernur & Wakil Gubernur HIMA Keperawatan</h4>
+                                <p class="text-xs text-slate-500">Poltekkes Kemenkes Riau</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 bg-white p-4 rounded-xl shadow-sm border border-slate-100 hover:border-gold transition">
+                            <div class="w-12 h-12 flex-shrink-0 bg-blue-50 text-navy rounded-lg flex items-center justify-center text-xl">
+                                <i class="fas fa-praying-hands"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-navy text-sm md:text-base">Ketua Rohis</h4>
+                                <p class="text-xs text-slate-500">SMAN 12 Pekanbaru</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 bg-white p-4 rounded-xl shadow-sm border border-slate-100 hover:border-gold transition">
+                            <div class="w-12 h-12 flex-shrink-0 bg-blue-50 text-navy rounded-lg flex items-center justify-center text-xl">
+                                <i class="fas fa-star-and-crescent"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-navy text-sm md:text-base">Ketua Divisi Agama OSIS</h4>
+                                <p class="text-xs text-slate-500">SMAN 12 Pekanbaru</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 bg-white p-4 rounded-xl shadow-sm border border-slate-100 hover:border-gold transition">
+                            <div class="w-12 h-12 flex-shrink-0 bg-blue-50 text-navy rounded-lg flex items-center justify-center text-xl">
+                                <i class="fas fa-child"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-navy text-sm md:text-base">Ketua & Wakil Ketua</h4>
+                                <p class="text-xs text-slate-500">Forum Anak Tampan</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 bg-white p-4 rounded-xl shadow-sm border border-slate-100 hover:border-gold transition">
+                            <div class="w-12 h-12 flex-shrink-0 bg-blue-50 text-navy rounded-lg flex items-center justify-center text-xl">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-navy text-sm md:text-base">Ketua & Wakil Ketua OSIS</h4>
+                                <p class="text-xs text-slate-500">SMPN 20 Pekanbaru</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pengalaman Profesional / Jasa (Bagian Baru) -->
+            <div class="mb-20">
+                <h3 class="text-2xl font-bold text-navy mb-8 flex items-center justify-center gap-3">
+                    <i class="fas fa-laptop-code text-gold"></i> Pengalaman & Layanan Jasa
+                </h3>
+                <div class="max-w-3xl mx-auto bg-white p-8 rounded-2xl shadow-sm border-t-4 border-navy hover:-translate-y-1 transition duration-300">
+                    <div class="flex flex-col md:flex-row gap-6 items-start md:items-center">
+                        <div class="w-16 h-16 bg-blue-50 text-navy rounded-full flex items-center justify-center text-3xl flex-shrink-0">
+                            <i class="fas fa-file-signature"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold text-navy mb-2">Freelance Academic Writer & Document Formatter</h4>
+                            <p class="text-slate-600 leading-relaxed text-sm md:text-base">
+                                Berpengalaman dalam memberikan layanan jasa (joki) pengetikan dan penyusunan tugas akademik. Meliputi pengerjaan <strong>makalah, proposal, merapikan format dokumen Microsoft Word</strong>, dan tugas tertulis lainnya. Bekerja secara cepat, teliti, dan mengutamakan kepuasan klien.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Prestasi (Projects equivalent) -->
+            <div>
+                <h3 class="text-2xl font-bold text-navy mb-8 text-center flex items-center justify-center gap-3">
+                    <i class="fas fa-trophy text-gold"></i> Pencapaian & Prestasi
+                </h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Prestasi 1 -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border-t-4 border-gold hover:-translate-y-2 transition duration-300">
+                        <div class="w-12 h-12 bg-amber-100 text-gold rounded-full flex items-center justify-center text-xl mb-4">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <h4 class="font-bold text-navy mb-2">Medali Emas Bahasa Inggris</h4>
+                        <p class="text-sm text-slate-600">Tingkat Nasional, Kompetisi Sains Nasional (KSN)</p>
+                    </div>
+
+                    <!-- Prestasi 2 -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border-t-4 border-slate-300 hover:-translate-y-2 transition duration-300">
+                        <div class="w-12 h-12 bg-slate-100 text-slate-500 rounded-full flex items-center justify-center text-xl mb-4">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <h4 class="font-bold text-navy mb-2">Medali Perak & Juara 2 Bhs. Indonesia</h4>
+                        <p class="text-sm text-slate-600">Tingkat Nasional, Kompetisi Sains Nasional (KSN)</p>
+                    </div>
+
+                    <!-- Prestasi 3 -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border-t-4 border-gold hover:-translate-y-2 transition duration-300">
+                        <div class="w-12 h-12 bg-amber-100 text-gold rounded-full flex items-center justify-center text-xl mb-4">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h4 class="font-bold text-navy mb-2">Juara 2 Kompetisi Inovasi Mahasiswa</h4>
+                        <p class="text-sm text-slate-600">Poltekkes Kemenkes 2025 (Kategori DM)</p>
+                    </div>
+
+                    <!-- Prestasi 4 -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border-t-4 border-orange-700 hover:-translate-y-2 transition duration-300">
+                        <div class="w-12 h-12 bg-orange-100 text-orange-700 rounded-full flex items-center justify-center text-xl mb-4">
+                            <i class="fas fa-book-quran"></i>
+                        </div>
+                        <h4 class="font-bold text-navy mb-2">Juara Tahfidz & Tilawah Al-Qur'an</h4>
+                        <p class="text-sm text-slate-600">Juara 3 Tingkat SMP, dan berbagai juara di tingkat Kelurahan & Kecamatan.</p>
+                    </div>
+
+                    <!-- Prestasi 5 -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border-t-4 border-navy hover:-translate-y-2 transition duration-300 md:col-span-2 lg:col-span-2">
+                        <div class="w-12 h-12 bg-blue-100 text-navy rounded-full flex items-center justify-center text-xl mb-4">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h4 class="font-bold text-navy mb-2">Sertifikasi & Partisipasi</h4>
+                        <p class="text-sm text-slate-600">Memiliki berbagai sertifikat dalam acara keagamaan, bela diri, hingga bidang literasi (pembuatan cerpen dan puisi).</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION & FOOTER -->
+    <footer id="contact" class="bg-navy pt-20 pb-10 border-t-4 border-gold">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold text-white mb-6">Mari Berdiskusi & Berkolaborasi</h2>
+            <p class="text-slate-300 mb-10">Tertarik untuk menggunakan jasa pembuatan tugas (makalah/proposal) atau bertukar gagasan? Jangan ragu untuk menghubungi saya melalui kontak di bawah ini.</p>
+            
+            <div class="flex flex-col sm:flex-row justify-center gap-6 mb-16">
+                <!-- Instagram -->
+                <a href="https://instagram.com/agungv03" target="_blank" class="flex items-center justify-center gap-3 bg-white/10 hover:bg-gold text-white px-8 py-4 rounded-xl transition duration-300 w-full sm:w-auto">
+                    <i class="fab fa-instagram text-2xl"></i>
+                    <span class="font-medium text-lg">@agungv03</span>
+                </a>
+                
+                <!-- Placeholder Email (Tinggal ganti href mailto) -->
+                <a href="mailto:email@example.com" class="flex items-center justify-center gap-3 bg-white/10 hover:bg-gold text-white px-8 py-4 rounded-xl transition duration-300 w-full sm:w-auto">
+                    <i class="fas fa-envelope text-2xl"></i>
+                    <span class="font-medium text-lg">Kirim Email</span>
+                </a>
+            </div>
+
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-slate-400 text-sm">
+                    &copy; 2026 Agung Valentino. All rights reserved.
+                </p>
+                <div class="text-slate-400 text-sm flex gap-2">
+                    <span>Pekanbaru, Indonesia</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script untuk Mobile Menu -->
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Tutup menu saat link diklik (di versi mobile)
+        const menuLinks = menu.querySelectorAll('a');
+        menuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
+
+
